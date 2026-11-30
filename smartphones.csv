@@ -1,0 +1,101 @@
+brand,model,storage_gb,price_inr,in_stock
+Apple,iPhone 16 Pro Max,256,144900.00,true
+Apple,iPhone 16 Pro,128,119900.00,true
+Apple,iPhone 16 Plus,128,89900.00,true
+Apple,iPhone 16,128,79900.00,true
+Apple,iPhone 15 Pro Max,512,159900.00,false
+Apple,iPhone 15 Pro,256,129900.00,true
+Apple,iPhone 15 Plus,256,89900.00,true
+Apple,iPhone 15,128,69900.00,true
+Apple,iPhone 14,128,59900.00,true
+Apple,iPhone 13,128,49900.00,false
+Samsung,Galaxy S24 Ultra,512,139999.00,true
+Samsung,Galaxy S24+,256,99999.00,true
+Samsung,Galaxy S24,128,74999.00,true
+Samsung,Galaxy S23 Ultra,256,109999.00,false
+Samsung,Galaxy S23 FE,128,39999.00,true
+Samsung,Galaxy Z Fold6,512,164999.00,true
+Samsung,Galaxy Z Flip6,256,109999.00,true
+Samsung,Galaxy A55 5G,256,42999.00,true
+Samsung,Galaxy A35 5G,128,30999.00,true
+Samsung,Galaxy M55 5G,128,26999.00,true
+Samsung,Galaxy M35 5G,128,19999.00,true
+Samsung,Galaxy F55 5G,256,29999.00,false
+OnePlus,OnePlus 12,512,69999.00,true
+OnePlus,OnePlus 12R,256,42999.00,true
+OnePlus,OnePlus 11 5G,256,56999.00,false
+OnePlus,OnePlus 11R 5G,128,35999.00,true
+OnePlus,OnePlus Open,512,139999.00,true
+OnePlus,OnePlus Nord 4,256,32999.00,true
+OnePlus,OnePlus Nord CE4,128,24999.00,true
+OnePlus,OnePlus Nord CE4 Lite,128,19999.00,true
+Google,Pixel 9 Pro XL,256,124999.00,true
+Google,Pixel 9 Pro,256,109999.00,true
+Google,Pixel 9,256,79999.00,true
+Google,Pixel 8 Pro,128,98999.00,false
+Google,Pixel 8,128,62999.00,true
+Google,Pixel 8a,128,52999.00,true
+Google,Pixel 7a,128,37999.00,false
+Nothing,Phone (2),256,39999.00,true
+Nothing,Phone (2a) Plus,256,27999.00,true
+Nothing,Phone (2a),128,23999.00,true
+CMF,Phone 1,128,15999.00,true
+Xiaomi,14 Ultra,512,99999.00,true
+Xiaomi,14,512,69999.00,true
+Xiaomi,14 CIVI,256,42999.00,true
+Redmi,Note 13 Pro+ 5G,256,31999.00,true
+Redmi,Note 13 Pro 5G,128,24999.00,true
+Redmi,Note 13 5G,128,16999.00,true
+Redmi,13 5G,128,13999.00,true
+Redmi,Redmi 12 5G,128,11999.00,false
+POCO,F6 5G,256,29999.00,true
+POCO,X6 Pro 5G,256,25999.00,true
+POCO,X6 5G,256,20999.00,true
+POCO,M6 Pro 5G,128,10999.00,true
+POCO,C65,128,7499.00,true
+Realme,GT 6,256,40999.00,true
+Realme,GT 6T,256,30999.00,true
+Realme,13 Pro+ 5G,256,32999.00,true
+Realme,13 Pro 5G,128,26999.00,true
+Realme,12+ 5G,128,19999.00,true
+Realme,Narzo 70 Pro 5G,128,18999.00,true
+Realme,Narzo 70x 5G,128,13499.00,false
+Realme,P1 Pro 5G,128,19999.00,true
+Realme,P1 5G,128,15999.00,true
+Vivo,X100 Pro,512,89999.00,true
+Vivo,X100,256,63999.00,false
+Vivo,V40 Pro,256,49999.00,true
+Vivo,V40,128,34999.00,true
+Vivo,V30 Pro,256,41999.00,true
+Vivo,T3 Ultra,128,31999.00,true
+Vivo,T3 Pro 5G,128,24999.00,true
+Vivo,T3x 5G,128,13499.00,true
+Vivo,Y200 Pro 5G,128,24999.00,true
+iQOO,iQOO 12 5G,256,52999.00,true
+iQOO,Neo 9 Pro,256,36999.00,true
+iQOO,Z9s Pro,128,24999.00,true
+iQOO,Z9s,128,19999.00,true
+iQOO,Z9 5G,128,18999.00,false
+iQOO,Z9x 5G,128,12999.00,true
+Motorola,Edge 50 Ultra,512,54999.00,true
+Motorola,Edge 50 Pro,256,31999.00,true
+Motorola,Edge 50 Fusion,128,22999.00,true
+Motorola,Edge 50 Neo,256,23999.00,true
+Motorola,Razr 50 Ultra,512,99999.00,true
+Motorola,G85 5G,128,17999.00,true
+Motorola,G64 5G,128,14999.00,true
+Motorola,G45 5G,128,10999.00,true
+OPPO,Reno 12 Pro 5G,256,36999.00,true
+OPPO,Reno 12 5G,256,32999.00,true
+OPPO,F27 Pro+ 5G,128,27999.00,true
+OPPO,F27 5G,128,22999.00,true
+OPPO,K12x 5G,128,12999.00,true
+ASUS,ROG Phone 8 Pro,512,94999.00,true
+ASUS,Zenfone 10,256,68999.00,false
+Lava,Agni 2 5G,256,19999.00,true
+Lava,Blaze Curve 5G,128,17999.00,true
+Lava,O2,128,8499.00,true
+Infinix,GT 20 Pro,256,24999.00,true
+Infinix,Note 40 Pro 5G,256,21999.00,true
+Tecno,Phantom V Fold2,512,79999.00,true
+Tecno,Camon 30 Premier,512,39999.00,true
