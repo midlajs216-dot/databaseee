@@ -1,0 +1,101 @@
+id,restaurant_name,city,cuisine,popular_dish,avg_price_inr,is_veg
+1,Murugan Idli Shop,Chennai,South Indian,Ghee Podi Idli,140.00,true
+2,Sangeetha Veg Restaurant,Chennai,South Indian,Masala Dosa,160.00,true
+3,Buhari Hotel,Chennai,Mughlai,Chicken 65 Biryani,320.00,false
+4,Anjappar Chettinad,Chennai,Chettinad,Mutton Chukka,380.00,false
+5,Ratna Cafe,Chennai,South Indian,Sambar Idli,120.00,true
+6,Saravana Bhavan,Chennai,South Indian,Mini Tiffin,210.00,true
+7,Dindigul Thalappakatti,Chennai,Biryani,Seeraga Samba Mutton Biryani,390.00,false
+8,Junior Kuppanna,Coimbatore,Kongunadu,Chicken Pallipalayam,340.00,false
+9,Annapoorna Gowrishankar,Coimbatore,South Indian,Ghee Roast Dosa,150.00,true
+10,Haribhavanam,Coimbatore,Chettinad,Pepper Chicken Fry,310.00,false
+11,Amma Mess,Madurai,South Indian,Kari Dosa,260.00,false
+12,Konar Mess,Madurai,South Indian,Mutton Kola Urundai,280.00,false
+13,Kumar Mess,Madurai,Chettinad,Nalli Fry,410.00,false
+14,A2B Adyar Ananda Bhavan,Chennai,South Indian,Chole Bhature,190.00,true
+15,Namma Veedu Vasanta Bhavan,Chennai,South Indian,Rava Kesari,110.00,true
+16,MTR Mavalli Tiffin Rooms,Bengaluru,South Indian,Rava Idli,150.00,true
+17,Vidyarthi Bhavan,Bengaluru,South Indian,Benne Masala Dosa,130.00,true
+18,CTR Shri Sagar,Bengaluru,South Indian,Butter Masala Dosa,135.00,true
+19,Meghana Foods,Bengaluru,Andhra,Boneless Chicken Biryani,350.00,false
+20,Nagarjuna,Bengaluru,Andhra,Andhra Veg Meals,290.00,true
+21,Truffles,Bengaluru,Continental,All American Cheese Burger,340.00,false
+22,Empire Restaurant,Bengaluru,North Indian,Ghee Rice and Kebab,280.00,false
+23,Rameshwaram Cafe,Bengaluru,South Indian,Ghee Pudi Thatte Idli,145.00,true
+24,Veena Stores,Bengaluru,South Indian,Khara Bath,90.00,true
+25,Corner House,Bengaluru,Desserts,Death By Chocolate,240.00,true
+26,Paradise Biryani,Hyderabad,Hyderabadi,Royal Chicken Dum Biryani,360.00,false
+27,Bawarchi,Hyderabad,Hyderabadi,Mutton Dum Biryani,420.00,false
+28,Shah Ghouse,Hyderabad,Hyderabadi,Haleem,310.00,false
+29,Chutneys,Hyderabad,South Indian,Babai Idli,180.00,true
+30,Cafe Niloufer,Hyderabad,Bakery,Irani Chai and Osmania Biscuit,110.00,true
+31,Pista House,Hyderabad,Hyderabadi,Zafrani Chicken Biryani,350.00,false
+32,Minerva Coffee Shop,Hyderabad,South Indian,Onion Rava Dosa,175.00,true
+33,Shadab,Hyderabad,Mughlai,Mutton Marag,330.00,false
+34,Sarvi,Hyderabad,Irani,Mutton Seekh Kebab,340.00,false
+35,Hotel Rumaan,Hyderabad,Hyderabadi,Beef Sheekh Kabab,220.00,false
+36,Paragon Restaurant,Kozhikode,Malabar,Chicken Dum Biryani,290.00,false
+37,Rahmath Hotel,Kozhikode,Malabar,Beef Biryani,270.00,false
+38,Dhe Puttu,Kochi,Kerala,Chemba Puttu and Kadala,240.00,true
+39,Kayees Rahmathulla Cafe,Kochi,Malabar,Mutton Biryani,330.00,false
+40,Arippa Restaurant,Kochi,Kerala,Appam and Fish Molee,390.00,false
+41,Villa Maya,Thiruvananthapuram,Kerala,Kerala Sadya,550.00,true
+42,Zam Zam Restaurant,Thiruvananthapuram,Arabian,Al Faham Chicken,320.00,false
+43,Indian Coffee House,Thrissur,South Indian,Beetroot Masala Dosa,95.00,true
+44,Brindhavan Vegetarian,Palakkad,South Indian,Ghee Pongal,115.00,true
+45,Topform Restaurant,Kozhikode,Malabar,Malabar Parotta and Beef Fry,250.00,false
+46,Leopold Cafe,Mumbai,Continental,Chicken Stroganoff,520.00,false
+47,Britannia and Co,Mumbai,Parsi,Chicken Berry Pulao,650.00,false
+48,Bademiya,Mumbai,Mughlai,Chicken Tikka Roll,260.00,false
+49,Cannon Pav Bhaji,Mumbai,Street Food,Butter Pav Bhaji,160.00,true
+50,Cafe Madras,Mumbai,South Indian,Neer Dosa,140.00,true
+51,Swati Snacks,Mumbai,Gujarati,Panki Chutney,240.00,true
+52,Gajalee,Mumbai,Seafood,Bombil Fry,480.00,false
+53,Kyani and Co,Mumbai,Irani,Keema Pav,210.00,false
+54,Shree Thaker Bhojanalay,Mumbai,Gujarati,Gujarati Thali,650.00,true
+55,Sardar Pav Bhaji,Mumbai,Street Food,Cheese Pav Bhaji,210.00,true
+56,Karims,Delhi,Mughlai,Mutton Burra,450.00,false
+57,Moti Mahal,Delhi,North Indian,Butter Chicken,520.00,false
+58,Saravana Bhavan Janpath,Delhi,South Indian,Paper Masala Dosa,230.00,true
+59,Bukhara,Delhi,North Indian,Dal Bukhara,950.00,true
+60,Gulati Restaurant,Delhi,North Indian,Paneer Tikka Masala,460.00,true
+61,Sita Ram Diwan Chand,Delhi,Street Food,Chole Bhature,120.00,true
+62,Al Jawahar,Delhi,Mughlai,Chicken Jahangiri,390.00,false
+63,Kake Da Hotel,Delhi,North Indian,Saag Meat,420.00,false
+64,Rajinder Da Dhaba,Delhi,North Indian,Galouti Kebab,340.00,false
+65,Wengers,Delhi,Bakery,Chicken Patty,95.00,false
+66,Peter Cat,Kolkata,Continental,Chelo Kebab,580.00,false
+67,Arsalan,Kolkata,Biryani,Kolkata Mutton Biryani,380.00,false
+68,Flurys,Kolkata,Bakery,Rum Ball and English Breakfast,490.00,false
+69,6 Ballygunge Place,Kolkata,Bengali,Kosha Mangsho,540.00,false
+70,Oh Calcutta,Kolkata,Bengali,Smoked Hilsa,790.00,false
+71,Kewpies Kitchen,Kolkata,Bengali,Daab Chingri,680.00,false
+72,Nizam Restaurant,Kolkata,Mughlai,Double Egg Chicken Roll,160.00,false
+73,Mitra Cafe,Kolkata,Bengali,Fish Kabiraji,220.00,false
+74,Paramount Sherbets,Kolkata,Beverages,Daab Sherbet,90.00,true
+75,Balaram Mullick,Kolkata,Sweets,Baked Rosogolla,80.00,true
+76,Vaishali,Pune,South Indian,SPDP Chaat,130.00,true
+77,Goodluck Cafe,Pune,Irani,Bun Maska and Chai,110.00,true
+78,Kayani Bakery,Pune,Bakery,Shrewsbury Biscuits,180.00,true
+79,Blue Nile,Pune,Irani,Chicken Biryani,340.00,false
+80,Durvankur Dining Hall,Pune,Maharashtrian,Maharashtrian Thali,350.00,true
+81,Agashiye,Ahmedabad,Gujarati,Traditional Gujarati Thali,850.00,true
+82,Manek Chowk,Ahmedabad,Street Food,Gwalia Dosa,150.00,true
+83,Swati Snacks Ahmedabad,Ahmedabad,Gujarati,Handvo,230.00,true
+84,Das Khaman,Ahmedabad,Gujarati,Nylon Khaman Dhokla,110.00,true
+85,Gordhan Thal,Ahmedabad,Gujarati,Special Veg Thali,450.00,true
+86,Laxmi Misthan Bhandar,Jaipur,Rajasthani,Dal Baati Churma,420.00,true
+87,Rawat Mishthan Bhandar,Jaipur,Rajasthani,Pyaaz Kachori,70.00,true
+88,Chokhi Dhani,Jaipur,Rajasthani,Rajasthani Village Thali,800.00,true
+89,Handi Restaurant,Jaipur,North Indian,Laal Maas,560.00,false
+90,Tapri Central,Jaipur,Cafe,Vada Pav and Masala Chai,190.00,true
+91,Tunday Kababi,Lucknow,Awadhi,Galouti Kebab and Paratha,240.00,false
+92,Idris Biryani,Lucknow,Awadhi,Lucknowi Mutton Biryani,320.00,false
+93,Royal Cafe,Lucknow,Street Food,Basket Chaat,180.00,true
+94,Dastarkhwan,Lucknow,Mughlai,Chicken Masala,350.00,false
+95,Prakash Ki Mashoor Kulfi,Lucknow,Desserts,Falooda Kulfi,110.00,true
+96,Kesar Da Dhaba,Amritsar,Punjabi,Amritsari Kulcha and Dal Makhani,280.00,true
+97,Bharawan Da Dhaba,Amritsar,Punjabi,Paneer Kulcha,240.00,true
+98,Beera Chicken House,Amritsar,Punjabi,Tandoori Chicken,390.00,false
+99,Giani Tea Stall,Amritsar,Beverages,Masala Chai and Butter Toast,85.00,true
+100,Ahuja Lassi,Amritsar,Beverages,Peda Lassi,95.00,true
