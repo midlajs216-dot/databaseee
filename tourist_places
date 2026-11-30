@@ -1,0 +1,101 @@
+id,place_name,city,state,category,entry_fee_inr,unesco_site
+1,Brihadeeswarar Temple,Thanjavur,Tamil Nadu,Heritage,0.00,true
+2,Meenakshi Amman Temple,Madurai,Tamil Nadu,Spiritual,0.00,false
+3,Shore Temple,Mahabalipuram,Tamil Nadu,Heritage,40.00,true
+4,Ooty Botanical Gardens,Ooty,Tamil Nadu,Nature,50.00,false
+5,Kodaikanal Lake,Kodaikanal,Tamil Nadu,Nature,0.00,false
+6,Vivekananda Rock Memorial,Kanyakumari,Tamil Nadu,Monument,30.00,false
+7,Ramanathaswamy Temple,Rameswaram,Tamil Nadu,Spiritual,0.00,false
+8,Marina Beach,Chennai,Tamil Nadu,Beach,0.00,false
+9,Yercaud Lake,Yercaud,Tamil Nadu,Nature,30.00,false
+10,Dhanushkodi Beach,Rameswaram,Tamil Nadu,Beach,0.00,false
+11,Munnar Tea Gardens,Munnar,Kerala,Nature,100.00,false
+12,Alleppey Backwaters,Alappuzha,Kerala,Nature,0.00,false
+13,Fort Kochi,Kochi,Kerala,Heritage,0.00,false
+14,Athirappilly Waterfalls,Thrissur,Kerala,Nature,50.00,false
+15,Periyar Wildlife Sanctuary,Thekkady,Kerala,Wildlife,45.00,false
+16,Varkala Cliff Beach,Varkala,Kerala,Beach,0.00,false
+17,Edakkal Caves,Wayanad,Kerala,Heritage,50.00,false
+18,Padmanabhaswamy Temple,Thiruvananthapuram,Kerala,Spiritual,0.00,false
+19,Bekal Fort,Kasaragod,Kerala,Fort,25.00,false
+20,Jatayu Earth Center,Kollam,Kerala,Adventure,450.00,false
+21,Mysore Palace,Mysuru,Karnataka,Palace,100.00,false
+22,Hampi Group of Monuments,Hampi,Karnataka,Heritage,40.00,true
+23,Abbey Falls,Coorg,Karnataka,Nature,15.00,false
+24,Jog Falls,Shimoga,Karnataka,Nature,20.00,false
+25,Lalbagh Botanical Garden,Bengaluru,Karnataka,Nature,30.00,false
+26,Bangalore Palace,Bengaluru,Karnataka,Palace,240.00,false
+27,Gokarna Om Beach,Gokarna,Karnataka,Beach,0.00,false
+28,Bandipur National Park,Chamarajanagar,Karnataka,Wildlife,350.00,false
+29,Badami Cave Temples,Bagalkot,Karnataka,Heritage,25.00,false
+30,Nandi Hills,Chikkaballapur,Karnataka,Nature,20.00,false
+31,Charminar,Hyderabad,Telangana,Monument,25.00,false
+32,Golconda Fort,Hyderabad,Telangana,Fort,25.00,false
+33,Ramoji Film City,Hyderabad,Telangana,Entertainment,1350.00,false
+34,Ramappa Temple,Mulugu,Telangana,Heritage,25.00,true
+35,Hussain Sagar Lake,Hyderabad,Telangana,Nature,0.00,false
+36,Tirumala Venkateswara Temple,Tirupati,Andhra Pradesh,Spiritual,0.00,false
+37,Araku Valley,Visakhapatnam,Andhra Pradesh,Nature,0.00,false
+38,Borra Caves,Visakhapatnam,Andhra Pradesh,Nature,80.00,false
+39,RK Beach,Visakhapatnam,Andhra Pradesh,Beach,0.00,false
+40,Lepakshi Temple,Anantapur,Andhra Pradesh,Heritage,0.00,false
+41,Baga Beach,Calangute,Goa,Beach,0.00,false
+42,Basilica of Bom Jesus,Old Goa,Goa,Heritage,0.00,true
+43,Dudhsagar Falls,Sonaulim,Goa,Nature,100.00,false
+44,Aguada Fort,Candolim,Goa,Fort,0.00,false
+45,Palolem Beach,Canacona,Goa,Beach,0.00,false
+46,Gateway of India,Mumbai,Maharashtra,Monument,0.00,false
+47,Ajanta Caves,Aurangabad,Maharashtra,Heritage,40.00,true
+48,Ellora Caves,Aurangabad,Maharashtra,Heritage,40.00,true
+49,Marine Drive,Mumbai,Maharashtra,Landmark,0.00,false
+50,Elephanta Caves,Mumbai,Maharashtra,Heritage,40.00,true
+51,Shaniwar Wada,Pune,Maharashtra,Fort,25.00,false
+52,Lonavala Tiger Point,Lonavala,Maharashtra,Nature,0.00,false
+53,Mahabaleshwar Arthur Seat,Mahabaleshwar,Maharashtra,Nature,0.00,false
+54,Chhatrapati Shivaji Terminus,Mumbai,Maharashtra,Heritage,0.00,true
+55,Tadoba National Park,Chandrapur,Maharashtra,Wildlife,200.00,false
+56,Taj Mahal,Agra,Uttar Pradesh,Monument,50.00,true
+57,Agra Fort,Agra,Uttar Pradesh,Fort,50.00,true
+58,Fatehpur Sikri,Agra,Uttar Pradesh,Heritage,50.00,true
+59,Kashi Vishwanath Temple,Varanasi,Uttar Pradesh,Spiritual,0.00,false
+60,Dashashwamedh Ghat,Varanasi,Uttar Pradesh,Spiritual,0.00,false
+61,Bara Imambara,Lucknow,Uttar Pradesh,Heritage,50.00,false
+62,Sarnath Stupa,Varanasi,Uttar Pradesh,Heritage,25.00,false
+63,Red Fort,New Delhi,Delhi,Fort,50.00,true
+64,Qutub Minar,New Delhi,Delhi,Monument,40.00,true
+65,India Gate,New Delhi,Delhi,Monument,0.00,false
+66,Humayuns Tomb,New Delhi,Delhi,Heritage,40.00,true
+67,Lotus Temple,New Delhi,Delhi,Spiritual,0.00,false
+68,Akshardham Temple,New Delhi,Delhi,Spiritual,0.00,false
+69,Hawa Mahal,Jaipur,Rajasthan,Palace,50.00,false
+70,Amer Fort,Jaipur,Rajasthan,Fort,100.00,true
+71,City Palace Jaipur,Jaipur,Rajasthan,Palace,200.00,false
+72,Jantar Mantar Jaipur,Jaipur,Rajasthan,Heritage,50.00,true
+73,Lake Pichola,Udaipur,Rajasthan,Nature,0.00,false
+74,City Palace Udaipur,Udaipur,Rajasthan,Palace,300.00,false
+75,Mehrangarh Fort,Jodhpur,Rajasthan,Fort,200.00,false
+76,Jaisalmer Fort,Jaisalmer,Rajasthan,Fort,50.00,true
+77,Ranthambore National Park,Sawai Madhopur,Rajasthan,Wildlife,150.00,false
+78,Pushkar Brahma Temple,Pushkar,Rajasthan,Spiritual,0.00,false
+79,Statue of Unity,Kevadia,Gujarat,Monument,150.00,false
+80,Rann of Kutch,Kutch,Gujarat,Nature,100.00,false
+81,Gir National Park,Junagadh,Gujarat,Wildlife,150.00,false
+82,Somnath Temple,Veraval,Gujarat,Spiritual,0.00,false
+83,Rani Ki Vav,Patan,Gujarat,Heritage,40.00,true
+84,Sabarmati Ashram,Ahmedabad,Gujarat,Heritage,0.00,false
+85,Golden Temple,Amritsar,Punjab,Spiritual,0.00,false
+86,Jallianwala Bagh,Amritsar,Punjab,Monument,0.00,false
+87,Wagah Border,Amritsar,Punjab,Landmark,0.00,false
+88,Rock Garden,Chandigarh,Chandigarh,Art,30.00,false
+89,Rohtang Pass,Manali,Himachal Pradesh,Nature,50.00,false
+90,Mall Road Shimla,Shimla,Himachal Pradesh,Landmark,0.00,false
+91,Spiti Valley,Kaza,Himachal Pradesh,Adventure,0.00,false
+92,Rishikesh Laxman Jhula,Rishikesh,Uttarakhand,Spiritual,0.00,false
+93,Valley of Flowers,Chamoli,Uttarakhand,Nature,150.00,true
+94,Jim Corbett National Park,Nainital,Uttarakhand,Wildlife,200.00,false
+95,Dal Lake,Srinagar,Jammu and Kashmir,Nature,0.00,false
+96,Pangong Tso Lake,Leh,Ladakh,Nature,0.00,false
+97,Victoria Memorial,Kolkata,West Bengal,Monument,30.00,false
+98,Howrah Bridge,Kolkata,West Bengal,Landmark,0.00,false
+99,Sundarbans National Park,South 24 Parganas,West Bengal,Wildlife,60.00,true
+100,Kaziranga National Park,Golaghat,Assam,Wildlife,100.00,true
