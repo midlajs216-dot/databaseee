@@ -1,0 +1,101 @@
+id,brand,model,fuel_type,body_type,price_lakhs,automatic
+1,Maruti Suzuki,Swift,Petrol,Hatchback,6.49,true
+2,Maruti Suzuki,Baleno,Petrol,Hatchback,6.66,true
+3,Maruti Suzuki,Brezza,Petrol,SUV,8.34,true
+4,Maruti Suzuki,Fronx,Petrol,SUV,7.51,true
+5,Maruti Suzuki,Grand Vitara,Hybrid,SUV,10.99,true
+6,Maruti Suzuki,Ertiga,CNG,MPV,8.69,false
+7,Maruti Suzuki,Wagon R,CNG,Hatchback,5.54,true
+8,Maruti Suzuki,Dzire,Petrol,Sedan,6.57,true
+9,Maruti Suzuki,Jimny,Petrol,SUV,12.74,true
+10,Maruti Suzuki,Invicto,Hybrid,MPV,25.21,true
+11,Tata,Nexon,Petrol,SUV,8.00,true
+12,Tata,Nexon EV,Electric,SUV,12.49,true
+13,Tata,Punch,Petrol,SUV,6.13,true
+14,Tata,Punch EV,Electric,SUV,9.99,true
+15,Tata,Harrier,Diesel,SUV,14.99,true
+16,Tata,Safari,Diesel,SUV,15.49,true
+17,Tata,Altroz,Petrol,Hatchback,6.65,true
+18,Tata,Tiago,CNG,Hatchback,4.99,true
+19,Tata,Curvv,Petrol,SUV,9.99,true
+20,Tata,Curvv EV,Electric,SUV,17.49,true
+21,Hyundai,Creta,Petrol,SUV,11.00,true
+22,Hyundai,Creta N Line,Petrol,SUV,16.82,true
+23,Hyundai,Venue,Petrol,SUV,7.94,true
+24,Hyundai,i20,Petrol,Hatchback,7.04,true
+25,Hyundai,Grand i10 Nios,CNG,Hatchback,5.92,true
+26,Hyundai,Verna,Petrol,Sedan,11.00,true
+27,Hyundai,Exter,CNG,SUV,6.13,true
+28,Hyundai,Alcazar,Diesel,SUV,14.99,true
+29,Hyundai,Tucson,Diesel,SUV,29.02,true
+30,Hyundai,Ioniq 5,Electric,SUV,46.05,true
+31,Mahindra,XUV700,Diesel,SUV,13.99,true
+32,Mahindra,Scorpio-N,Diesel,SUV,13.85,true
+33,Mahindra,Scorpio Classic,Diesel,SUV,13.62,false
+34,Mahindra,Thar,Diesel,SUV,11.35,true
+35,Mahindra,Thar ROXX,Diesel,SUV,12.99,true
+36,Mahindra,XUV 3XO,Petrol,SUV,7.79,true
+37,Mahindra,Bolero,Diesel,SUV,9.79,false
+38,Mahindra,Bolero Neo,Diesel,SUV,9.95,false
+39,Mahindra,XUV400 EV,Electric,SUV,15.49,true
+40,Mahindra,Marazzo,Diesel,MPV,14.59,false
+41,Toyota,Innova Crysta,Diesel,MPV,19.99,false
+42,Toyota,Innova Hycross,Hybrid,MPV,19.77,true
+43,Toyota,Fortuner,Diesel,SUV,33.43,true
+44,Toyota,Urban Cruiser Hyryder,Hybrid,SUV,11.14,true
+45,Toyota,Glanza,Petrol,Hatchback,6.86,true
+46,Toyota,Taisor,Petrol,SUV,7.74,true
+47,Toyota,Hilux,Diesel,Pickup,30.40,true
+48,Toyota,Camry,Hybrid,Sedan,46.17,true
+49,Toyota,Vellfire,Hybrid,MPV,122.00,true
+50,Toyota,Land Cruiser 300,Diesel,SUV,210.00,true
+51,Kia,Seltos,Petrol,SUV,10.90,true
+52,Kia,Sonet,Diesel,SUV,7.99,true
+53,Kia,Carens,Petrol,MPV,10.52,true
+54,Kia,Carnival,Diesel,MPV,63.90,true
+55,Kia,EV6,Electric,SUV,60.97,true
+56,Honda,City,Petrol,Sedan,11.82,true
+57,Honda,City e:HEV,Hybrid,Sedan,19.00,true
+58,Honda,Amaze,Petrol,Sedan,7.20,true
+59,Honda,Elevate,Petrol,SUV,11.69,true
+60,Skoda,Kushaq,Petrol,SUV,10.89,true
+61,Skoda,Slavia,Petrol,Sedan,10.69,true
+62,Skoda,Kodiaq,Petrol,SUV,39.99,true
+63,Skoda,Superb,Petrol,Sedan,54.00,true
+64,Volkswagen,Taigun,Petrol,SUV,11.70,true
+65,Volkswagen,Virtus,Petrol,Sedan,11.56,true
+66,Volkswagen,Tiguan,Petrol,SUV,35.17,true
+67,MG,Hector,Petrol,SUV,13.99,true
+68,MG,Hector Plus,Diesel,SUV,17.30,true
+69,MG,Astor,Petrol,SUV,9.98,true
+70,MG,ZS EV,Electric,SUV,18.98,true
+71,MG,Comet EV,Electric,Hatchback,6.99,true
+72,MG,Windsor EV,Electric,SUV,13.50,true
+73,MG,Gloster,Diesel,SUV,38.80,true
+74,Renault,Kwid,Petrol,Hatchback,4.70,true
+75,Renault,Triber,Petrol,MPV,6.00,true
+76,Renault,Kiger,Petrol,SUV,6.00,true
+77,Nissan,Magnite,Petrol,SUV,5.99,true
+78,Nissan,X-Trail,Petrol,SUV,49.92,true
+79,Citroen,C3,Petrol,Hatchback,6.16,true
+80,Citroen,eC3,Electric,Hatchback,11.61,true
+81,Citroen,C3 Aircross,Petrol,SUV,8.49,true
+82,Citroen,Basalt,Petrol,SUV,7.99,true
+83,Jeep,Compass,Diesel,SUV,18.99,true
+84,Jeep,Meridian,Diesel,SUV,24.99,true
+85,Jeep,Wrangler,Petrol,SUV,67.65,true
+86,BYD,Atto 3,Electric,SUV,24.99,true
+87,BYD,Seal,Electric,Sedan,41.00,true
+88,BYD,eMAX 7,Electric,MPV,26.90,true
+89,BMW,3 Series Gran Limousine,Petrol,Sedan,60.60,true
+90,BMW,X1,Diesel,SUV,49.90,true
+91,BMW,X5,Diesel,SUV,97.00,true
+92,Mercedes-Benz,C-Class,Petrol,Sedan,61.85,true
+93,Mercedes-Benz,GLA,Diesel,SUV,51.75,true
+94,Mercedes-Benz,GLC,Diesel,SUV,75.90,true
+95,Audi,A4,Petrol,Sedan,46.02,true
+96,Audi,Q3,Petrol,SUV,44.25,true
+97,Audi,Q5,Petrol,SUV,65.51,true
+98,Volvo,XC40 Recharge,Electric,SUV,54.95,true
+99,Volvo,XC60,Petrol,SUV,68.90,true
+100,Force,Gurkha,Diesel,SUV,16.75,false
