@@ -1,0 +1,101 @@
+id,title,genre,release_year,rating,language
+1,The Shawshank Redemption,Drama,1994,9.3,English
+2,The Godfather,Crime,1972,9.2,English
+3,The Dark Knight,Action,2008,9.0,English
+4,Schindler's List,History,1993,9.0,English
+5,12 Angry Men,Drama,1957,9.0,English
+6,The Lord of the Rings: The Return of the King,Fantasy,2003,9.0,English
+7,Pulp Fiction,Crime,1994,8.9,English
+8,Inception,Sci-Fi,2010,8.8,English
+9,Fight Club,Drama,1999,8.8,English
+10,Forrest Gump,Drama,1994,8.8,English
+11,The Matrix,Sci-Fi,1999,8.7,English
+12,Goodfellas,Crime,1990,8.7,English
+13,Interstellar,Sci-Fi,2014,8.7,English
+14,Parasite,Thriller,2019,8.5,Korean
+15,Spirited Away,Animation,2001,8.6,Japanese
+16,The Green Mile,Drama,1999,8.6,English
+17,Se7en,Thriller,1995,8.6,English
+18,The Silence of the Lambs,Thriller,1991,8.6,English
+19,Saving Private Ryan,War,1998,8.6,English
+20,City of God,Crime,2002,8.6,Portuguese
+21,Life Is Beautiful,Comedy,1997,8.6,Italian
+22,The Prestige,Mystery,2006,8.5,English
+23,The Departed,Crime,2006,8.5,English
+24,Gladiator,Action,2000,8.5,English
+25,Whiplash,Drama,2014,8.5,English
+26,The Lion King,Animation,1994,8.5,English
+27,Back to the Future,Sci-Fi,1985,8.5,English
+28,Alien,Horror,1979,8.5,English
+29,Django Unchained,Western,2012,8.5,English
+30,WALL-E,Animation,2008,8.4,English
+31,The Shining,Horror,1980,8.4,English
+32,Avengers: Endgame,Action,2019,8.4,English
+33,Spider-Man: Into the Spider-Verse,Animation,2018,8.4,English
+34,Coco,Animation,2017,8.4,English
+35,Your Name,Animation,2016,8.4,Japanese
+36,Joker,Drama,2019,8.4,English
+37,3 Idiots,Comedy,2009,8.4,Hindi
+38,Taare Zameen Par,Drama,2007,8.3,Hindi
+39,Dangal,Biography,2016,8.3,Hindi
+40,Lagaan,Sport,2001,8.1,Hindi
+41,Swades,Drama,2004,8.2,Hindi
+42,Chak De! India,Sport,2007,8.1,Hindi
+43,Gangs of Wasseypur,Crime,2012,8.2,Hindi
+44,Andhadhun,Thriller,2018,8.2,Hindi
+45,Tumbbad,Horror,2018,8.2,Hindi
+46,Drishyam,Thriller,2015,8.2,Hindi
+47,Zindagi Na Milegi Dobara,Drama,2011,8.2,Hindi
+48,Queen,Comedy,2013,8.1,Hindi
+49,Barfi!,Romance,2012,8.1,Hindi
+50,Kahaani,Mystery,2012,8.1,Hindi
+51,Vikram,Action,2022,8.3,Tamil
+52,Kaithi,Action,2019,8.4,Tamil
+53,Soorarai Pottru,Drama,2020,8.7,Tamil
+54,Jai Bhim,Drama,2021,8.8,Tamil
+55,96,Romance,2018,8.5,Tamil
+56,Ratsasan,Thriller,2018,8.3,Tamil
+57,Asuran,Action,2019,8.4,Tamil
+58,Vada Chennai,Crime,2018,8.4,Tamil
+59,Pariyerum Perumal,Drama,2018,8.7,Tamil
+60,Super Deluxe,Thriller,2019,8.3,Tamil
+61,Maharaja,Thriller,2024,8.5,Tamil
+62,Meiyazhagan,Drama,2024,8.4,Tamil
+63,Ponniyin Selvan: I,History,2022,7.6,Tamil
+64,Master,Action,2021,7.4,Tamil
+65,Leo,Action,2023,7.2,Tamil
+66,Jailer,Action,2023,7.1,Tamil
+67,Baahubali 2: The Conclusion,Action,2017,8.2,Telugu
+68,Baahubali: The Beginning,Action,2015,8.0,Telugu
+69,RRR,Action,2022,7.8,Telugu
+70,Eega,Fantasy,2012,7.7,Telugu
+71,C/o Kancharapalem,Drama,2018,8.8,Telugu
+72,Jersey,Sport,2019,8.5,Telugu
+73,Mahanati,Biography,2018,8.4,Telugu
+74,Kalki 2898 AD,Sci-Fi,2024,7.1,Telugu
+75,Pushpa: The Rise,Action,2021,7.6,Telugu
+76,K.G.F: Chapter 2,Action,2022,8.2,Kannada
+77,K.G.F: Chapter 1,Action,2018,8.2,Kannada
+78,Kantara,Action,2022,8.2,Kannada
+79,777 Charlie,Adventure,2022,8.7,Kannada
+80,Lucia,Thriller,2013,8.3,Kannada
+81,Manjummel Boys,Thriller,2024,8.2,Malayalam
+82,Aavesham,Action,2024,7.9,Malayalam
+83,Premalu,Romance,2024,7.8,Malayalam
+84,Bramayugam,Horror,2024,7.8,Malayalam
+85,2018,Drama,2023,8.3,Malayalam
+86,Kumbalangi Nights,Drama,2019,8.5,Malayalam
+87,Premam,Romance,2015,8.3,Malayalam
+88,Bangalore Days,Drama,2014,8.3,Malayalam
+89,Drishyam (Malayalam),Thriller,2013,8.3,Malayalam
+90,Jana Gana Mana,Thriller,2022,8.3,Malayalam
+91,Oppenheimer,Biography,2023,8.3,English
+92,Dune: Part Two,Sci-Fi,2024,8.5,English
+93,Dune,Sci-Fi,2021,8.0,English
+94,Top Gun: Maverick,Action,2022,8.2,English
+95,Everything Everywhere All at Once,Sci-Fi,2022,7.8,English
+96,The Batman,Action,2022,7.8,English
+97,Mad Max: Fury Road,Action,2015,8.1,English
+98,Get Out,Horror,2017,7.8,English
+99,A Quiet Place,Horror,2018,7.5,English
+100,Knives Out,Mystery,2019,7.9,English
